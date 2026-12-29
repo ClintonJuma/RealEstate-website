@@ -5,7 +5,7 @@ services:
     plan: free
     region: frankfurt
     rootDir: realestate
-    buildCommand: ./build.sh
+    buildCommand: bash build.sh
     startCommand: gunicorn realestate.wsgi:application
     healthCheckPath: /healthz/
     envVars:
