@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: zabs-legacy-homes
+    runtime: python
+    plan: free
+    region: frankfurt
+    rootDir: realestate
+    buildCommand: bash build.sh
+    startCommand: gunicorn realestate.wsgi:application
+    healthCheckPath: /healthz/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: ALLOWED_HOSTS
+        value: zabs-legacy-homes.onrender.com
+      - key: CSRF_TRUSTED_ORIGINS
+        value: https://zabs-legacy-homes.onrender.com
