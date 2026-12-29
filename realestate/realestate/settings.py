@@ -6,7 +6,7 @@ from pathlib import Path
 import os
 from django.core.exceptions import ImproperlyConfigured
 
-BASE_DIR = Path(__file__).resolve().parent.parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Keep the secret outside source control. Generate a fresh value and set
 # DJANGO_SECRET_KEY in the environment before running the application.
