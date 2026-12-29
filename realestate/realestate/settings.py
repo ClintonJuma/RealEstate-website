@@ -6,7 +6,7 @@ from pathlib import Path
 import os
 from django.core.exceptions import ImproperlyConfigured
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
 # Keep the secret outside source control. Generate a fresh value and set
 # DJANGO_SECRET_KEY in the environment before running the application.
@@ -82,7 +82,6 @@ USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = "/static/"
-STATICFILES_DIRS = [os.path.join(BASE_DIR, "static")]
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
