@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Django
+*.log
+staticfiles/
+local_settings.py
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases: preserve the existing tracked database until its contents
+# have been reviewed and intentionally removed from version control.
+# *.sqlite3
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
