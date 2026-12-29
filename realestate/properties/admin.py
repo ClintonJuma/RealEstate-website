@@ -8,11 +8,10 @@ class PropertyAdmin(admin.ModelAdmin):
     list_filter = ("status", "listing_type", "property_type", "featured", "is_demo")
     search_fields = ("title", "location", "description")
     list_editable = ("status", "featured")
-    exclude = ("image",)
     fieldsets = (
         ("Property details", {"fields": ("title", "description", "location", "property_type", "listing_type", "price")}),
         ("Features", {"fields": ("bedrooms", "bathrooms", "area_sqm")}),
-        ("Images", {"fields": ("image_url",)}),
+        ("Images", {"fields": ("image", "image_url")}),
         ("Listing status", {"fields": ("status", "featured", "is_demo")}),
     )
 
